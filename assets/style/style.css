@@ -1,0 +1,164 @@
+body{
+
+    padding:0px;
+    margin:0;
+    background-image:url("/assets/images/waterwaves.jpg");
+    background-size:cover;
+    background-attachment:fixed;
+    font-family:Arial,Helvetica,sans-serif;
+
+
+}
+header{
+    background-color:goldenrod;
+    color:white;
+    background-size:50px;
+    margin-top:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-radius:50px;
+    width:90%;
+    just
+   
+}
+nav ul{
+    display: flex;
+    list-style-type: none;
+}
+nav ul li{
+    margin: 0 15px;
+    text-decoration: none;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding:10px 15px;
+    border-radius:20px;
+}
+nav ul li a:hover{
+    background-color:red;
+    color:yellow;
+}
+.dropdown{
+    position:relative;
+    display:inline-block;
+}
+.dropdown-content{
+    display:none;
+    position:absolute;
+    background-color:goldenrod;
+    min-width:160px;
+    z-index:1;
+    border-radius:0 0 10px 10px;
+}
+.dropdown:hover .dropdown-content{
+    display:block;
+}
+.dropdown-content a{
+    color:white;
+    padding:10px 15px;
+    text-decoration:none;
+    display:block;
+}
+.dropdown-content a:hover{
+    background-color:red;
+    color:yellow;
+}
+.btn{
+    background-color:#2d93b8ff;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+}
+/* main section */
+main {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rem 6rem;
+  color: #e0e6ed;
+}
+
+.main-content {
+  max-width: 600px;
+  flex: 1;
+}
+
+.subtitle {
+  color: #9ba3af;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.left{
+  flex: 1;
+}
+
+.eft h2{
+    font-size:50px;
+}
+
+.description {
+  color: #a9b3c1;
+  margin: 1.5rem 0;
+  line-height: 1.7;
+}
+
+.explore-btn {
+  display: inline-block;
+  padding: 0.8rem 1.8rem;
+  border: 1px solid #a9b3c1;
+  border-radius: 30px;
+  text-decoration: none;
+  color: #e0e6ed;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.explore-btn:hover {
+  background-color: rgba(240, 184, 58, 1);
+  color: #000;
+}
+
+/* Image and box */
+.right {
+  flex: 1;
+  display: flex;
+  
+}
+.cross-img{
+    display:flex;
+    justify-content:flex-end;
+}
+.cross-img img {
+    height:400px;
+    width:400px;
+    border-radius:10px;
+
+
+}
+
+.box {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background-color: #3e70adff;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.box h2 {
+  font-size: 2rem;
+  color: #c89618ff;
+}
+
+.box p {
+  font-size: 0.9rem;
+  color: #a9b3c1;
+}
